@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VOKASIR PRO — All-in-One POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">V</div><div><b>VOKASIR <span>PRO</span></b><small>ALL-IN-ONE BUSINESS</small></div></div>
+    <div class="store-switch"><span class="store-dot"></span><div><b id="storeNameSide">Toko Demo</b><small>Cabang Utama</small></div><span class="chevron">⌄</span></div>
+    <div class="nav-label">MENU UTAMA</div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard"><i>▦</i> Dashboard</button>
+      <button class="nav-item" data-page="pos"><i>▣</i> Kasir / POS <kbd>F2</kbd></button>
+      <button class="nav-item" data-page="transactions"><i>↔</i> Transaksi</button>
+      <button class="nav-item" data-page="products"><i>◇</i> Produk & Stok</button>
+      <button class="nav-item" data-page="customers"><i>♙</i> Pelanggan</button>
+      <button class="nav-item" data-page="suppliers"><i>▤</i> Supplier</button>
+      <div class="nav-label">MANAJEMEN</div>
+      <button class="nav-item" data-page="reports"><i>▥</i> Laporan</button>
+      <button class="nav-item" data-page="employees"><i>♧</i> Karyawan</button>
+      <button class="nav-item" data-page="settings"><i>⚙</i> Pengaturan</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="online"><span></span> Mode demo aktif</div><div class="user-card"><div class="avatar">AD</div><div><b>Administrator</b><small>Owner / Admin</small></div><button title="Profil">•••</button></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="crumb">Workspace <span>/</span> <b id="pageCrumb">Dashboard</b></div><div class="top-actions"><span class="date" id="today"></span><button class="icon-btn" title="Notifikasi">♧<em></em></button><div class="top-avatar">AD</div></div></header>
+    <section class="content" id="content"></section>
+    <footer>VOKASIR PRO <span>•</span> Preview produk · Data tersimpan di browser perangkat ini</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+<script src="app.js"></script>
+</body></html>
