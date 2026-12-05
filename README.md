@@ -65,3 +65,9 @@ Desain frontend telah diperbarui dengan visual premium: sidebar navy, aksen indi
 
 ### Catatan status fitur
 UI demo menyimpan data pada browser yang sedang dipakai. Jangan menggunakannya sebagai sistem transaksi produksi atau menjualnya sebagai layanan siap pakai sebelum backend, multi-tenant isolation, validasi, keamanan, payment gateway, dan pengujian operasional selesai.
+
+
+## Retail POS workflow (v1.2 demo)
+The POS preview supports SKU/barcode lookup (USB/Bluetooth scanners that type into the focused field and send Enter), product selection, cart quantity controls, stock validation, customer selection, fixed-amount discount, configurable tax rate, cash received/change calculation, simulated non-cash methods, transaction history, CSV export and printable receipt. Set the store tax rate in Settings. Confirm the correct tax treatment with the company's tax/accounting team before operational use.
+
+**Operational limitation:** this package remains a single-browser demo using `localStorage`. It is suitable for demonstrations and workflow testing, not yet for live multi-cashier/multi-branch company operations. Transactions are not synchronized between devices. Real QRIS/card settlement requires a payment provider/EDC integration; production use also requires deployed API/database, authentication and role permissions, tenant/branch isolation, backups, audit logs, concurrency-safe stock updates and tested recovery procedures.
