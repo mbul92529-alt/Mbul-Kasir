@@ -6,7 +6,7 @@
 <style>
 :root{--bg:#0b1220;--panel:#121d30;--panel2:#17253b;--line:#263750;--text:#edf3fb;--muted:#9fb0c7;--blue:#5aa7ff;--green:#35c98a;--amber:#f5bd4f;--red:#ff7272}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
-header{padding:24px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center;background:#0e192a}
+header{padding:24px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center;background:#0e192a}.header-left{display:flex;align-items:center;gap:16px;min-width:0}.back-btn{display:inline-flex;align-items:center;gap:8px;margin:0;padding:10px 14px;border:1px solid #3a526f;border-radius:10px;background:#172840;color:#eaf3ff;text-decoration:none;font-size:13px;font-weight:700;white-space:nowrap;transition:.2s}.back-btn:hover{background:#244365;border-color:#5aa7ff;transform:translateX(-2px)}
 .brand{font-size:21px;font-weight:800;letter-spacing:.4px}.brand span{color:var(--blue)}.sub{color:var(--muted);font-size:13px}
 main{max-width:1200px;margin:auto;padding:28px 18px 60px}.hero{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:24px}.hero h1{font-size:clamp(26px,4vw,38px);margin:0 0 8px}.hero p{margin:0;color:var(--muted);max-width:700px}
 .pill{border:1px solid #31547b;background:#132a45;color:#a9d2ff;padding:7px 12px;border-radius:30px;font-size:12px;white-space:nowrap}
@@ -21,7 +21,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 </style>
 </head>
 <body>
-<header><div><div class="brand">VOKASIR <span>PRO</span></div><div class="sub">Retail Point of Sale · Hardware Test Center</div></div><div class="pill">DUAL MODE · SIMULATION + DEVICE TEST</div></header>
+<header><div class="header-left"><a class="back-btn" href="index.html" aria-label="Kembali ke halaman utama">← <span>Kembali</span></a><div><div class="brand">VOKASIR <span>PRO</span></div><div class="sub">Retail Point of Sale · Hardware Test Center</div></div></div><div class="pill">DUAL MODE · SIMULATION + DEVICE TEST</div></header>
 <main>
 <section class="hero"><div><h1>Hardware Test Center</h1><p>Uji alur perangkat kasir dan periksa koneksi perangkat yang kompatibel. Mulai dari barcode scanner, printer struk, cash drawer, customer display, hingga timbangan digital.</p></div><div class="pill">Versi demonstrasi lokal</div></section>
 <div class="notice"><b>Catatan integrasi:</b> Barcode scanner USB mode keyboard biasanya dapat langsung diuji. Printer, cash drawer, customer display, dan timbangan membutuhkan driver, protokol, serta kadang aplikasi penghubung lokal. Dukungan aktual bergantung pada merek dan model perangkat.</div>
